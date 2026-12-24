@@ -3,7 +3,10 @@
 # Personal job-search configuration
 # Target: Mid-level Data Engineering roles in India
 
-# Preferred job titles
+# --------------------------------------------------
+# 1. JOB TITLE FILTERS
+# --------------------------------------------------
+
 title_filter:
   positive:
     # Main target roles
@@ -12,7 +15,6 @@ title_filter:
     - "Cloud Data Engineer"
 
     # Related data engineering roles
-    - "Senior Data Engineer"
     - "Big Data Engineer"
     - "Data Platform Engineer"
     - "Data Infrastructure Engineer"
@@ -24,14 +26,14 @@ title_filter:
     - "DataOps Engineer"
     - "Databricks Engineer"
     - "Spark Engineer"
-
-    # Cloud data technologies and platforms
-    - "Azure Synapse"
-    - "Azure Databricks"
+    - "Azure Synapse Engineer"
+    - "Azure Databricks Engineer"
     - "AWS Data Engineer"
     - "GCP Data Engineer"
 
   negative:
+    # Exclude entry-level and internship roles
+    - "Junior"
     - "word:Intern"
     - "word:Interns"
     - "Internship"
@@ -40,18 +42,37 @@ title_filter:
     - "Apprenticeship"
     - "Trainee"
 
-# Location preferences
+# --------------------------------------------------
+# 2. LOCATION PREFERENCES
+# --------------------------------------------------
+
 location_filter:
   allow:
     - "India"
     - "Remote"
 
-# Exclude internship and entry-level seniority tiers
+# --------------------------------------------------
+# 3. SENIORITY PREFERENCES
+# --------------------------------------------------
+
 skip_tiers:
   - intern
   - entry
 
-# Prefer English job descriptions when multiple
-# language versions of the same posting exist
+# --------------------------------------------------
+# 4. LANGUAGE PREFERENCE
+# --------------------------------------------------
+
 preferred_languages:
   - en
+
+# --------------------------------------------------
+# 5. INDIA JOB BOARDS
+# --------------------------------------------------
+
+job_boards:
+  - name: Instahyre
+    careers_url: https://www.instahyre.com/
+    provider: instahyre
+    enabled: true
+    notes: "India technology jobs — data engineering and cloud roles"
