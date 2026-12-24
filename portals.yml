@@ -1,11 +1,13 @@
 
-# My Career-Ops — Abdul Raheem
+# ==========================================================
+# MY CAREER-OPS — ABDUL RAHEEM
 # Personal job-search configuration
 # Target: Mid-level Data Engineering roles in India
+# ==========================================================
 
-# --------------------------------------------------
+# ----------------------------------------------------------
 # 1. JOB TITLE FILTERS
-# --------------------------------------------------
+# ----------------------------------------------------------
 
 title_filter:
   positive:
@@ -26,14 +28,14 @@ title_filter:
     - "DataOps Engineer"
     - "Databricks Engineer"
     - "Spark Engineer"
+
+    # Cloud data technologies
     - "Azure Synapse Engineer"
     - "Azure Databricks Engineer"
     - "AWS Data Engineer"
     - "GCP Data Engineer"
 
   negative:
-    # Exclude entry-level and internship roles
-    - "Junior"
     - "word:Intern"
     - "word:Interns"
     - "Internship"
@@ -41,38 +43,126 @@ title_filter:
     - "Apprentice"
     - "Apprenticeship"
     - "Trainee"
+    - "word:Junior"
 
-# --------------------------------------------------
-# 2. LOCATION PREFERENCES
-# --------------------------------------------------
+# ----------------------------------------------------------
+# 2. LOCATION FILTER
+# ----------------------------------------------------------
 
 location_filter:
   allow:
     - "India"
     - "Remote"
 
-# --------------------------------------------------
-# 3. SENIORITY PREFERENCES
-# --------------------------------------------------
+# ----------------------------------------------------------
+# 3. SENIORITY FILTER
+# ----------------------------------------------------------
 
 skip_tiers:
   - intern
   - entry
 
-# --------------------------------------------------
-# 4. LANGUAGE PREFERENCE
-# --------------------------------------------------
+# ----------------------------------------------------------
+# 4. PREFERRED JOB DESCRIPTION LANGUAGE
+# ----------------------------------------------------------
 
 preferred_languages:
   - en
 
-# --------------------------------------------------
-# 5. INDIA JOB BOARDS
-# --------------------------------------------------
+# ----------------------------------------------------------
+# 5. JOB SEARCH QUERIES
+# ----------------------------------------------------------
+# These searches discover postings from public job pages.
+# Results may include expired or duplicate vacancies.
 
-job_boards:
-  - name: Instahyre
-    careers_url: https://www.instahyre.com/
-    provider: instahyre
+search_queries:
+
+  # Greenhouse job boards
+  - name: India Data Engineer - Greenhouse
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Data Engineer" India'
     enabled: true
-    notes: "India technology jobs — data engineering and cloud roles"
+
+  - name: India Azure Data Engineer - Greenhouse
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Azure Data Engineer" India'
+    enabled: true
+
+  - name: India Cloud Data Engineer - Greenhouse
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Cloud Data Engineer" India'
+    enabled: true
+
+  # Ashby job boards
+  - name: India Data Engineer - Ashby
+    query: 'site:jobs.ashbyhq.com "Data Engineer" India'
+    enabled: true
+
+  - name: India Azure Data Engineer - Ashby
+    query: 'site:jobs.ashbyhq.com "Azure Data Engineer" India'
+    enabled: true
+
+  # Lever job boards
+  - name: India Data Engineer - Lever
+    query: 'site:jobs.lever.co "Data Engineer" India'
+    enabled: true
+
+  - name: India Cloud Data Engineer - Lever
+    query: 'site:jobs.lever.co "Cloud Data Engineer" India'
+    enabled: true
+
+  # SmartRecruiters
+  - name: India Data Engineer - SmartRecruiters
+    query: 'site:jobs.smartrecruiters.com "Data Engineer" India'
+    enabled: true
+
+  # Broader India job discovery
+  - name: India Data Engineer Jobs
+    query: '"Data Engineer" jobs India'
+    enabled: true
+
+  - name: India Azure Data Engineer Jobs
+    query: '"Azure Data Engineer" jobs India'
+    enabled: true
+
+  - name: India Cloud Data Engineer Jobs
+    query: '"Cloud Data Engineer" jobs India'
+    enabled: true
+
+  - name: India Databricks Engineer Jobs
+    query: '"Databricks Engineer" jobs India'
+    enabled: true
+
+  - name: India ETL Engineer Jobs
+    query: '"ETL Engineer" jobs India'
+    enabled: true
+
+  - name: India Analytics Engineer Jobs
+    query: '"Analytics Engineer" jobs India'
+    enabled: true
+
+  # Remote opportunities
+  - name: Remote Data Engineer - India
+    query: '"Data Engineer" remote India jobs'
+    enabled: true
+
+  - name: Remote Azure Data Engineer - India
+    query: '"Azure Data Engineer" remote India jobs'
+    enabled: true
+
+  - name: Remote Cloud Data Engineer - India
+    query: '"Cloud Data Engineer" remote India jobs'
+    enabled: true
+
+# ----------------------------------------------------------
+# 6. TRACKED COMPANIES
+# ----------------------------------------------------------
+# Add verified employer career pages here later.
+# Keep this section empty until company URLs are checked.
+
+tracked_companies: []
+
+# ----------------------------------------------------------
+# 7. JOB BOARDS
+# ----------------------------------------------------------
+# Add only providers confirmed to exist in this repository.
+# Do not add unverified provider names.
+
+job_boards: []
