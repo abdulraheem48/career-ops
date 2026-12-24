@@ -63,21 +63,19 @@ skip_tiers:
   - entry
 
 # ----------------------------------------------------------
-# 4. PREFERRED JOB DESCRIPTION LANGUAGE
+# 4. PREFERRED LANGUAGE
 # ----------------------------------------------------------
 
 preferred_languages:
   - en
 
 # ----------------------------------------------------------
-# 5. JOB SEARCH QUERIES
+# 5. INDIA DATA ENGINEERING SEARCH QUERIES
 # ----------------------------------------------------------
-# These searches discover postings from public job pages.
-# Results may include expired or duplicate vacancies.
 
 search_queries:
 
-  # Greenhouse job boards
+  # Greenhouse
   - name: India Data Engineer - Greenhouse
     query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Data Engineer" India'
     enabled: true
@@ -90,7 +88,7 @@ search_queries:
     query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Cloud Data Engineer" India'
     enabled: true
 
-  # Ashby job boards
+  # Ashby
   - name: India Data Engineer - Ashby
     query: 'site:jobs.ashbyhq.com "Data Engineer" India'
     enabled: true
@@ -99,7 +97,7 @@ search_queries:
     query: 'site:jobs.ashbyhq.com "Azure Data Engineer" India'
     enabled: true
 
-  # Lever job boards
+  # Lever
   - name: India Data Engineer - Lever
     query: 'site:jobs.lever.co "Data Engineer" India'
     enabled: true
@@ -113,7 +111,7 @@ search_queries:
     query: 'site:jobs.smartrecruiters.com "Data Engineer" India'
     enabled: true
 
-  # Broader India job discovery
+  # General India searches
   - name: India Data Engineer Jobs
     query: '"Data Engineer" jobs India'
     enabled: true
@@ -138,7 +136,7 @@ search_queries:
     query: '"Analytics Engineer" jobs India'
     enabled: true
 
-  # Remote opportunities
+  # Remote jobs
   - name: Remote Data Engineer - India
     query: '"Data Engineer" remote India jobs'
     enabled: true
@@ -153,16 +151,32 @@ search_queries:
 
 # ----------------------------------------------------------
 # 6. TRACKED COMPANIES
+# India-focused technology employers
 # ----------------------------------------------------------
-# Add verified employer career pages here later.
-# Keep this section empty until company URLs are checked.
 
-tracked_companies: []
+tracked_companies:
+
+  - name: Freshworks
+    careers_url: https://careers.smartrecruiters.com/freshworks
+    notes: "Technology and SaaS company. Search for data engineering and cloud roles."
+    enabled: true
+
+  - name: Atlassian
+    careers_url: https://www.atlassian.com/company/careers/all-jobs
+    notes: "Collaboration and developer tools. Check India-based data engineering opportunities."
+    enabled: true
+
+  - name: Maxim AI
+    careers_url: https://www.getmaxim.ai/careers
+    scan_method: websearch
+    scan_query: '"Maxim AI" OR "getmaxim" careers "engineer" OR "data"'
+    notes: "Bangalore-based AI evaluation and observability platform."
+    enabled: true
 
 # ----------------------------------------------------------
 # 7. JOB BOARDS
 # ----------------------------------------------------------
-# Add only providers confirmed to exist in this repository.
-# Do not add unverified provider names.
+# Add only providers verified against this repository's
+# supported provider list.
 
 job_boards: []
