@@ -6,14 +6,12 @@ import { AppShell } from "@/components/app-shell";
 import { RouteProgressHost } from "@/components/route-progress-host";
 import { ThemeProvider } from "@/components/theme-provider";
 import { I18nProvider } from "@/components/i18n-provider";
-import { getLocale, getT } from "@/lib/i18n/server";
+import { getLocale } from "@/lib/i18n/server";
 import { FontApplier } from "@/components/font-applier";
 import { readFollowupsEnabled } from "@/lib/followups-server";
 import "./globals.css";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getT();
-
   return {
     title: "My Career-Ops — Abdul Raheem",
     description:
