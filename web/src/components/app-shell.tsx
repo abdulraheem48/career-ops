@@ -77,10 +77,16 @@ export function AppShell({
                   !collapsed && "md:flex"
                 )}
               >
-                <Link href="/" className="mb-8 flex items-center gap-2.5 px-1">
+                <Link
+                  href="/"
+                  aria-label="My Career-Ops home"
+                  className="mb-8 flex items-center gap-2.5 px-1"
+                >
                   <CoMark size={32} />
 
-                  <span className={`${instrumentSerif.className} relative -top-px text-2xl font-normal tracking-tight text-landing`}>
+                  <span
+                    className={`${instrumentSerif.className} relative -top-px text-2xl font-normal tracking-tight text-landing`}
+                  >
                     My Career-Ops
                   </span>
                 </Link>
