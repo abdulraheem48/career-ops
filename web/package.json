@@ -1,8 +1,9 @@
+
 {
   "name": "@career-ops/web",
   "version": "0.20.0",
   "private": true,
-  "description": "Official web experience for career-ops — local-first.",
+  "description": "My Career-Ops — Abdul Raheem's personal AI-powered career workspace.",
   "scripts": {
     "dev": "node server.mjs dev",
     "build": "next build",
