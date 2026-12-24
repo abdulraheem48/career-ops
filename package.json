@@ -1,7 +1,8 @@
+
 {
   "name": "career-ops",
   "version": "2.0.0",
-  "description": "Open-source AI job search that runs locally in your AI coding CLI: scan job portals, evaluate listings into a structured A-H report with a 1-5 score, tailor your CV, track applications",
+  "description": "My Career-Ops — Abdul Raheem's personal fork of an AI-powered job search, resume management, and career development workspace.",
   "private": true,
   "engines": {
     "node": "^22.19.0 || >=23.4.0"
