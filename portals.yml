@@ -1,1 +1,57 @@
 
+# My Career-Ops — Abdul Raheem
+# Personal job-search configuration
+# Target: Mid-level Data Engineering roles in India
+
+# Preferred job titles
+title_filter:
+  positive:
+    # Main target roles
+    - "Data Engineer"
+    - "Azure Data Engineer"
+    - "Cloud Data Engineer"
+
+    # Related data engineering roles
+    - "Senior Data Engineer"
+    - "Big Data Engineer"
+    - "Data Platform Engineer"
+    - "Data Infrastructure Engineer"
+    - "Data Warehouse Engineer"
+    - "Data Integration Engineer"
+    - "ETL Developer"
+    - "ETL Engineer"
+    - "Analytics Engineer"
+    - "DataOps Engineer"
+    - "Databricks Engineer"
+    - "Spark Engineer"
+
+    # Cloud data technologies and platforms
+    - "Azure Synapse"
+    - "Azure Databricks"
+    - "AWS Data Engineer"
+    - "GCP Data Engineer"
+
+  negative:
+    - "word:Intern"
+    - "word:Interns"
+    - "Internship"
+    - "Fresher"
+    - "Apprentice"
+    - "Apprenticeship"
+    - "Trainee"
+
+# Location preferences
+location_filter:
+  allow:
+    - "India"
+    - "Remote"
+
+# Exclude internship and entry-level seniority tiers
+skip_tiers:
+  - intern
+  - entry
+
+# Prefer English job descriptions when multiple
+# language versions of the same posting exist
+preferred_languages:
+  - en
