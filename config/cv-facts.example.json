@@ -1,18 +1,54 @@
+
 {
   "allow_metrics": [
-    "10 users"
+    "40+ KPIs",
+    "120% increase in data management efficiency"
   ],
   "allow_facts": [
-    "verified title or employer phrase"
+    "Data Engineer at EY",
+    "Azure Data Engineer at Wipro",
+    "Cloud Engineer at Wipro",
+    "Big Data Engineer at Wipro",
+    "AWS Cloud Data Lakes",
+    "Azure Data Factory",
+    "Azure Databricks",
+    "PySpark",
+    "SQL",
+    "Python",
+    "ETL/ELT pipelines",
+    "AWS S3",
+    "AWS IAM",
+    "AWS EKS",
+    "AWS Glue",
+    "AWS CloudFormation",
+    "Snowflake",
+    "Power BI",
+    "Apache Spark",
+    "B.Tech in Electrical Engineering",
+    "CGPA 7.62",
+    "Databricks Certified Associate Developer for Apache Spark",
+    "Databricks Data Engineer Associate",
+    "AWS Certified Cloud Practitioner",
+    "AWS Certified Solutions Architect Associate",
+    "SnowPro Core",
+    "Microsoft Azure Fundamentals AZ-900"
   ],
   "allow_swaps": [
     "evaluated -> conducted"
   ],
   "forbidden_phrases": [
     "Fortune 500",
-    "patented"
+    "patented",
+    "invented technology",
+    "10x performance improvement",
+    "managed a team of 50 engineers",
+    "architected enterprise-wide AI platforms"
   ],
   "warn_phrases": [
-    "maybe"
+    "maybe",
+    "world-class",
+    "industry-leading",
+    "revolutionary",
+    "expert"
   ]
 }
