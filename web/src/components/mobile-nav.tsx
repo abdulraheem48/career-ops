@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -165,9 +166,15 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
       <style>{STYLE}</style>
 
       <header className="co-mnav flex items-center gap-2 border-b border-border px-4 pb-3 md:hidden">
-        <Link href="/" className="flex min-h-[44px] items-center gap-2" aria-label={t("career-ops home")}>
+        <Link
+          href="/"
+          className="flex min-h-[44px] items-center gap-2"
+          aria-label={t("My Career-Ops home")}
+        >
           <CoMark size={26} />
-          <span className={`${instrumentSerif.className} relative -top-px text-xl text-landing`}>career-ops</span>
+          <span className={`${instrumentSerif.className} relative -top-px text-xl text-landing`}>
+            My Career-Ops
+          </span>
         </Link>
         <div className="ml-auto flex items-center gap-0.5">
           <ThemeToggle />
@@ -179,12 +186,21 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
             className="relative inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md p-2 text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
           >
             <Menu className="size-5" />
-            {running > 0 && <span aria-hidden className="co-pulse absolute right-1.5 top-1.5 size-2 rounded-full bg-brand ring-2 ring-surface" />}
+            {running > 0 && (
+              <span
+                aria-hidden
+                className="co-pulse absolute right-1.5 top-1.5 size-2 rounded-full bg-brand ring-2 ring-surface"
+              />
+            )}
           </button>
         </div>
       </header>
 
-      <div className={cn("co-mscrim md:hidden", open && "open")} onClick={() => setOpen(false)} aria-hidden />
+      <div
+        className={cn("co-mscrim md:hidden", open && "open")}
+        onClick={() => setOpen(false)}
+        aria-hidden
+      />
 
       <aside
         ref={panelRef}
@@ -192,13 +208,18 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
         aria-modal="true"
         aria-label={t("Navigation menu")}
         inert={!open}
-        className={cn("co-mdrawer flex flex-col border-l border-border bg-surface md:hidden", open && "open")}
+        className={cn(
+          "co-mdrawer flex flex-col border-l border-border bg-surface md:hidden",
+          open && "open",
+        )}
         onTouchStart={onTouchStart}
         onTouchMove={onTouchMove}
         onTouchEnd={onTouchEnd}
       >
         <div className="flex items-center justify-between px-4 py-3">
-          <span className={`${instrumentSerif.className} text-lg text-landing`}>{t("Menu")}</span>
+          <span className={`${instrumentSerif.className} text-lg text-landing`}>
+            {t("Menu")}
+          </span>
           <button
             type="button"
             onClick={() => setOpen(false)}
@@ -220,7 +241,9 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "flex items-center gap-3 rounded-lg px-3 py-3 text-[15px] transition-colors",
-                  active ? "bg-brand-soft text-brand-text" : "text-muted hover:bg-surface-hover hover:text-foreground",
+                  active
+                    ? "bg-brand-soft text-brand-text"
+                    : "text-muted hover:bg-surface-hover hover:text-foreground",
                 )}
               >
                 <Icon className="size-5" />
